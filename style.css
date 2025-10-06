@@ -1,0 +1,133 @@
+/* Fondo general para contrastar con header (oscuro) y footer (amarillo) */
+body {
+    background-color: #212529 !important; /* gris claro */
+    color: #212529 !important;
+}
+
+/* Footer */
+.footer {
+    background: #faad1b !important;  /* amarillo corporativo */
+    color: #fff !important;
+    font-weight: 500;
+    border-top: 4px solid #343a40; /* línea oscura para separar */
+}
+
+/* Tarjetas (ej. tickets) */
+.card {
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Ticket destacado */
+.ticket-item.highlight-item > .card {
+    border: 3px solid #ffc107 !important;
+    background-color: #fffbea !important;
+}
+
+/* Botón crear ticket */
+#new_ticket.btn {
+    background-color: #343a40 !important;
+    border-color: #343a40 !important;
+    color: #fff !important;
+}
+#new_ticket.btn:hover {
+    background-color: #faad1b !important;
+    border-color: #faad1b !important;
+    color: #000 !important;
+}
+
+/* Texto ganador */
+#winner_name {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px #000;
+}
+#winner_greet {
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 6px #000;
+}
+
+#raffle-animation {
+  background: #212529;
+  border: 2px solid #ffc107;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ticket-strip {
+  animation: scrollTickets 2.5s linear infinite;
+}
+
+.ticket {
+  background: #ffc107;
+  color: #212529;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  white-space: nowrap;
+  box-shadow: 2px 2px 6px rgba(0,0,0,.5);
+}
+
+@keyframes scrollTickets {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+#rouletteContainer {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border-radius: 10px;
+  scrollbar-width: none; /* firefox */
+}
+#rouletteContainer::-webkit-scrollbar { display: none; } /* chrome */
+
+.roulette-card {
+  display: inline-block;
+  width: 160px;
+  min-height: 110px;
+  margin: 0 10px;
+  padding: 8px;
+  background: #fff;
+  color: #212529;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transform-origin: center;
+}
+.roulette-card .small-code { font-weight:700; color:#0d6efd; }
+.roulette-card .small-agency { display:block; margin-top:6px; font-size:11px; color:#666; }
+.roulette-card.winner-highlight {
+  outline: 3px solid #ffc107;
+  transform: scale(1.05);
+}
+
+#tablaGanadores {
+    width: 100% !important;
+    table-layout: auto;
+    font-size: 14px; /* Opcional: texto más compacto */
+}
+
+#sidebarDesktop .nav-link {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+#sidebarDesktop .nav-link:hover {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107 !important;
+}
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+/* En móviles el contenido no debe tener margen */
+@media (max-width: 768px) {
+  #content {
+    margin-left: 0 !important;
+  }
+}

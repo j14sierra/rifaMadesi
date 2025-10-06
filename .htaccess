@@ -1,0 +1,6 @@
+RewriteEngine On
+
+ErrorDocument 404 /rifa/404.php
+RewriteRule ^login$ login.php
+RewriteRule ^logout$ logout.php
+
